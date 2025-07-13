@@ -1,5 +1,7 @@
 # Facilitated Dialogue Pipeline Summary
 
+Episode 8: Positive Impacts of AI - https://www.youtube.com/watch?v=FIYKGoZa0qk
+
 ## Metadata
 
 - **Run ID**: e00671e8-c4ab-4931-9ecd-2add9f582307
