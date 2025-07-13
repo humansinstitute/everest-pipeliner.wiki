@@ -1,4 +1,6 @@
-Welcome to the everest-pipeliner wiki!
+AIs in dialogue discussing different ideas presented in the Other Stuff Podcast 
+
+https://www.youtube.com/@OtherStuffAI
 
 Discussion Examples: 
 
