@@ -1,5 +1,7 @@
 # Dialogue Pipeline Summary
 
+Back to: [[Two-AIs-Analyse-No-Solutions-to-extract-the-Philosophy-of-Sovereign-Engineering]]
+
 ## Metadata
 - **Run ID**: f1e655cd-4f88-44dc-8304-0e4c02ac96ee
 - **Generated**: 2025-07-15T00:46:30.208Z
