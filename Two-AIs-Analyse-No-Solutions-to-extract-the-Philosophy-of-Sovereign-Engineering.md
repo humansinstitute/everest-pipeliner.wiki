@@ -5,4 +5,5 @@ I ran the same podcast transcript and prompts between two seperate models Grok 4
 - [[Run 1: Claude Sonnet 4 views on Sovereign Engineering]]
 - [[Run 2: Grok 4 views on Sovereign Engineering]]
 
-My thoughts
+Some thoughts:
+
