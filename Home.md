@@ -7,6 +7,7 @@ Discussion Examples:
 1. [[Exploring Episode Rise of the Generalist - on which job benefits most from AI]]
 2. [[Positive impacts of AI ‐ In which we realise Claude is a big commie underneath :)]]
 3. [[Two AIs Analyse No Solutions to extract the Philosophy of Sovereign Engineering]]
+4. [[A moderated Panel Discussion on a concept of values at Sovereign Engineering]]
 
 Tag me on nostr with any feedback:
 - npub1jss47s4fvv6usl7tn6yp5zamv2u60923ncgfea0e6thkza5p7c3q0afmzy
