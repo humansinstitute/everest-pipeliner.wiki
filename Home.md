@@ -8,6 +8,7 @@ Discussion Examples:
 2. [[Positive impacts of AI ‐ In which we realise Claude is a big commie underneath :)]]
 3. [[Two AIs Analyse No Solutions to extract the Philosophy of Sovereign Engineering]]
 4. [[A moderated Panel Discussion on a concept of values at Sovereign Engineering]]
+5. [[A security Review Panel on a Fictional App]]
 
 Here's a blossom link for a review of the principles in Sovereign engineering based on the two analysis in 3 & 4.
 https://blob.satellite.earth/8662ed878fa690a84af1073d3c800e1eb693576bb77df7b8c49d0476f32ddbe8
