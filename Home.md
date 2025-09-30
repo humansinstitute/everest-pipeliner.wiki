@@ -16,3 +16,10 @@ https://blob.satellite.earth/8662ed878fa690a84af1073d3c800e1eb693576bb77df7b8c49
 Tag me on nostr with any feedback:
 - npub1jss47s4fvv6usl7tn6yp5zamv2u60923ncgfea0e6thkza5p7c3q0afmzy
 - [https://primal.net/pw](https://primal.net/pw)
+
+
+----
+
+## How it works
+
+[[How it works]]
